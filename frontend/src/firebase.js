@@ -25,10 +25,10 @@ const mockAuth = {
     await new Promise(resolve => setTimeout(resolve, 800));
     
     // Demo authentication - replace with real Firebase users in production
-    if (email === "admin@qualitrack.local" && password === "Admin123!") {
+    if (email === "admin@qualitrack.local" && password === "Admin12345!") {
       const user = {
         uid: "admin-uid-12345",
-        email: "admin@qualitrack.local",
+        email: "admin300@qualitrack.local",
         displayName: "Admin User",
         emailVerified: true,
         isAnonymous: false,
